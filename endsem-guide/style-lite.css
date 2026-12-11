@@ -59,3 +59,7 @@ h2 { font-size: 14pt; }
 
 .tight li { margin: .6mm 0; }
 .mapfig svg { max-height: 120mm; }
+
+/* Model Answers: long page-cited answers may flow across pages */
+.qa-h + .answer { break-inside: auto; }
+.answer > .q { break-after: avoid; }

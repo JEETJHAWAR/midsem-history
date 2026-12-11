@@ -1,27 +1,37 @@
 # History endsem study guides
 
-The endsem version of the midsem pipeline in `study-guide/`. It covers **Sessions 12–15 and 17–22** of BMS-01 *World & Indian History* (Session 16 was the midsem).
+The endsem version of the midsem pipeline in `study-guide/`. It covers **Sessions 15 and 17–26** of BMS-01 *World & Indian History*, the syllabus confirmed in Lecture 28. Sessions 12–14 were taught before the midsem cut-off but are **not on the endsem**; their pages are kept in `off-syllabus/` and are not built.
 
-## What was made
+The endsem is **open book**, so the full guide is written as open-book notes: each session teaches the reading in order and points to the exact pages.
 
-| File | What it is | Pages |
-|---|---|---|
-| `History_Endsem_Study_Guide.pdf` | **Full guide.** Every reading and PPT, session by session, with priority badges, 8 maps, timelines, tables and an exam corner per session. Ends with a synthesis part: threads, who's who, glossary, 30 MCQs, 10 short-answer plans, 4 essay plans and a last-night sheet. | ~64 |
-| `History_Endsem_Exam_Essentials.pdf` | **Simple version.** Every key point in plain words, an e.g. for each idea, a map or diagram per session, and a model answer per session. Ends with a night-before revision sheet. | ~43 |
-| `History_Endsem_Model_Answers.pdf` | **All Q&A in one place.** Part A: the professor's own discussion questions from the slides, with plans. Part B: one model answer per session. Part C: extra short-answer and essay plans. | ~13 |
+## What is made
+
+| File | What it is |
+|---|---|
+| `History_Endsem_Study_Guide.pdf` | **Open-book notes.** For every session: where it fits, background, the thesis, the author's argument step by step with page tags, key ideas in simple words with examples, a "Find it in the reading" table (printed page and Compendium PDF page), connections to other sessions, a page-cited model essay and an exam corner. The front section has the exam format and rubric, the citation convention and a page-offset table for the WIH Compendium; the synthesis part has threads, who's who, glossary, a table of reading pairs, answer plans, cross-session essay plans and a last-night sheet. |
+| `History_Endsem_Exam_Essentials.pdf` | **Simple version.** Every key point in plain words with page numbers, an e.g. for each idea, and the core of a model answer per session. Ends with a night-before revision sheet. |
+| `History_Endsem_Model_Answers.pdf` | **All Q&A in one place.** Part A: likely questions per session. Part B: the page-cited model answers from the full guide. Part C: answer plans and cross-session essay plans. |
 
 ## Sources used
 
-- Readings from the "History endsem" folder: Chakravarti (ch. 8), al-Sharida, H.P. Ray (ch. 11), Wade, Burningham, Nadri (R13), T. Roy ch. 7, Furber ch. 3, Bowen, Barendse (ch. 14), Kosambi & Brush.
-- **Not in the folder, so the lecture PPT is the source:** Trocki (S19), Bose & Jalal (S21), Aspengren (S22). Khatun (S13), S. Bhattacharya (S15) and Kooria (S14) come from the extracts and summaries on the slides.
-- `notes/` holds the reading notes the guide was written from (one file per reading).
+- **WIH Compendium Part 2** (LMS): Nadri, T. Roy ch. 7, Bowen, Furber ch. 3, Trocki, Barendse, Kosambi & Brush, Aspengren, Amrith, Markovits, Tan & Kudaisya, Butalia chs. 2 and 4, Schwarz, Keenleyside, Pant & Super. Burningham's shipping chapter is a separate LMS file.
+- Lecture PPTs 15 and 17–28 (Lecture 28 gives the syllabus, exam format and rubric).
+- **Not on the LMS, so the lecture PPT is the source:** Bose & Jalal (S21; the textbook students carry, so the S21 table has a column for your own page numbers) and S. Bhattacharya (S15).
+- `notes/` holds the reading notes the guide was written from. The notes for S19 and S22–S26 carry page references.
 - The PDFs of the readings and the lecture text are **not** committed: this repo is public and they are copyrighted course material. Keep them in your local folder.
+
+## Page citations
+
+- `p. 97 [167]` = printed page 97, page 167 of the Compendium P2 PDF.
+- Aspengren has no journal page numbers: `art. p. 5 [234]` (pdf = article page + 229).
+- Butalia has no printed page numbers: `ch. 4 p. 20 [390]` (ch. 2: pdf = k + 344; ch. 4: pdf = k + 370).
+- Burningham (separate file): printed page = pdf page + 140.
 
 ## Differences from the midsem pipeline
 
-- `build.js`: new output names and header, new places, and 8 endsem maps (`s12_medieval`, `s12_qusman`, `s13_commodities`, `s14_islam`, `s15_ships`, `s17_surat`, `s19_opium`, `s20_ports`). Maps can now show region labels (`regions`) and custom mark labels (`markLabels`).
-- `style.css`: the simple-edition components (idea cards, e.g. strips, comparisons) also work in the full guide. Long boxes, grid columns and answers may now break across pages, which removes most half-empty pages.
-- `make_qa.py`: Part A collects the professor's discussion questions from each session's exam corner, because there were no class model answers for the endsem.
+- `build.js`: endsem output names and header; endsem maps including `s19_opium`, `s20_ports` and `s23_migrations` (Asian migration flows 1850–1930).
+- `style.css`: open-book components: `table.findit` (page-finder tables), `.pg` (inline page tags), `ol.steps` (numbered argument steps) and `.box.connect` (cross-session links).
+- `make_qa.py`: Part A takes each session's exam corner; Part B takes the page-cited `answer` blocks from `src/`; Part C takes synthesis sections S.5 and S.6.
 
 ## Build
 
@@ -33,6 +43,6 @@ node build.js --lite                       # Exam Essentials
 python3 make_qa.py && node build.js --qa   # Model Answers
 ```
 
-## Exam format
+## Exam format (Lecture 28)
 
-The course outline gives the final exam a weight of 35%. The midsem pattern (Lecture 16) was 10 MCQs × ½, 3 of 5 short answers × 10, and 1 essay × 15, in 2 hours, closed book. Confirm the endsem pattern with the professor.
+Open book: "handwritten notes, the given text book and the WIH compendium"; no internet or electronics. 50 marks, 2 hours, answer 2 of 4 essay questions (about 1,000–1,400 words each). Rubric per answer: introduction 3, evidence 6, counter-evidence 6, critical engagement with sources 5, conclusion and structure 5. The slide says **handwritten** notes: check with the professor before carrying printed ones.

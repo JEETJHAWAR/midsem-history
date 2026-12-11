@@ -102,7 +102,7 @@ table.compact td, table.compact th { padding: 1mm 1.6mm; font-size: 8.7pt; }
 .vflow .arrow { text-align: center; color: #5a6375; font-size: 12pt; line-height: 1.1; }
 
 /* ---------- concept grid ---------- */
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 3mm 0; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 3mm 0; align-items: start; }
 .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; margin: 3mm 0; }
 .grid2 > div, .grid3 > div { break-inside: avoid; }
 .card { border: 1px solid var(--line); border-radius: 5px; padding: 2.4mm 3mm; background: #fff; font-size: 9.3pt; }
@@ -246,3 +246,13 @@ table.findit td:first-child { width: 76%; }
 .steps > li::before { content: counter(st); position: absolute; left: 0; top: 1.3mm; width: 6mm; height: 6mm; border-radius: 50%; background: #263049; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 8pt; text-align: center; line-height: 6mm; }
 .box.connect { border-left: 4px solid var(--teal); background: var(--teal-bg); }
 .box.connect > .box-title { color: var(--teal); }
+
+/* one-line thesis box (full guide; the lite edition overrides the size) */
+.oneline { font-family: Inter, sans-serif; font-size: 10.5pt; font-weight: 600; line-height: 1.4;
+  background: var(--ink); color: #fff; border-radius: 6px; padding: 3mm 4mm; margin: 2mm 0 3.5mm; break-inside: avoid; }
+.oneline small { display: block; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-bottom: 1mm; font-weight: 600; }
+.oneline b { color: #ffd98a; }
+.oneline .pg { color: #d9c5f5; }
+table.rubric td.rowh { white-space: nowrap; width: 1%; }
+table.rubric td:last-child { font-weight: 700; }
+.answer > .q { break-after: avoid; }

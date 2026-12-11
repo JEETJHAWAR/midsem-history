@@ -311,7 +311,7 @@ async function pdf() {
   await page.pdf({
     path: OUT_PDF, format: 'A4', printBackground: true,
     displayHeaderFooter: true,
-    headerTemplate: `<div style="font-family:Inter,sans-serif;font-size:7px;color:#8a93a3;width:100%;padding:0 15mm;display:flex;justify-content:space-between"><span>BMS-01 · World &amp; Indian History · ${QA ? 'End-term Model Answers' : LITE ? 'End-term Exam Essentials (simple version)' : 'End-term Study Guide'}</span><span>Sessions 12–15, 17–22</span></div>`,
+    headerTemplate: `<div style="font-family:Inter,sans-serif;font-size:7px;color:#8a93a3;width:100%;padding:0 15mm;display:flex;justify-content:space-between"><span>BMS-01 · World &amp; Indian History · ${QA ? 'End-term Model Answers' : LITE ? 'End-term Exam Essentials (simple version)' : 'End-term Open-Book Notes'}</span><span>Sessions 15, 17–26</span></div>`,
     footerTemplate: '<div style="font-family:Inter,sans-serif;font-size:7.5px;color:#8a93a3;width:100%;text-align:center">Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>',
     margin: { top: '16mm', bottom: '16mm', left: '14mm', right: '14mm' },
   });
