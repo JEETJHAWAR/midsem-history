@@ -35,6 +35,7 @@ const ISLANDS = [
 ];
 
 const PLACES = {
+  Amoy:[118.1,24.45], Swatow:[116.7,23.35], Bangkok:[100.5,13.75], Medan:[98.67,3.59], KualaLumpur:[101.69,3.14], Mukden:[123.43,41.8], Dairen:[121.6,38.9], Saigon:[106.7,10.78], Batavia2:[106.83,-6.2],
   Baghdad:[44.4,33.3], Basra:[47.8,30.5], Siraf:[52.6,27.7], Hormuz:[56.5,27.1], Muscat:[58.4,23.6], Aden:[45,12.8],
   Cairo:[31.2,30], Alexandria:[29.9,31.2], Jeddah:[39.2,21.5], Kilwa:[39.5,-8.9], Malindi:[40.1,-3.2], Suez:[32.5,29.9],
   Cambay:[72.6,22.3], Surat:[72.8,21.2], Diu:[71,20.7], Calicut:[75.8,11.25], Cochin:[76.3,10], Quilon:[76.6,8.9], Goa:[73.8,15.5],
@@ -51,7 +52,7 @@ const PLACES = {
   Qasim:[43.97,26.33], Kuwait:[47.98,29.37], Bahrain:[50.55,26.2], Jubayl:[49.66,27.0], Uqayr:[50.2,25.65], Karachi:[67.0,24.86], Zanzibar:[39.2,-6.16], Madinah:[39.6,24.47], Mecca:[39.8,21.4], Bushire:[50.84,28.97], BandarAbbas:[56.27,27.18], Mocha:[43.25,13.32], Hudayda:[42.95,14.8], Lamu:[40.9,-2.27], Maldives:[73.5,4.2], Porbandar:[69.6,21.64],
   Patna:[85.1,25.6], Penang:[100.33,5.41], Singapore:[103.85,1.29], Lintin:[113.8,22.4], Macao:[113.55,22.2], HongKong:[114.17,22.3], Rangoon:[96.16,16.8], Colombo:[79.86,6.93], Ahmadabad:[72.58,23.03], Baroda:[73.18,22.3], Broach:[72.98,21.7], Agra:[78.0,27.18], Ponnani:[75.93,10.77], Gresik:[112.65,-7.16], Trowulan:[112.38,-7.56], Lamreh:[95.6,5.55], Brunei:[114.9,4.9], Sanya:[109.5,18.25], Chaul:[72.93,18.55], Daibul:[67.5,24.75], Kayal:[78.12,8.57], Batavia:[106.8,-6.2], Daman:[72.83,20.4], Aceh:[95.32,5.55], Pontian:[103.3,3.8], Oman:[57.5,22.3], Plassey:[88.25,23.8], Pondicherry:[79.83,11.93], Seringapatam:[76.68,12.42], Benkulen:[102.26,-3.8], Basra2:[47.8,30.5],
 };
-const LABEL = { Cairo:'Fustat (Old Cairo)', Qasim:'al-Qasim (Buraydah, Unayzah)', Jubayl:'al-Jubayl', Uqayr:'al-Uqayr', BandarAbbas:'Bandar Abbas (Gombroon)', Mocha:'Mocha (al-Mukka)', HongKong:'Hong Kong', Lintin:'Lintin', Sulawesi:'Sulawesi (Pontanoa)', Moluccas:'Moluccas →', ThaKae:'Tha Kae', Belitung:'Belitung wreck (c.826)', Quseir:'Quseir al-Qadim', Chaul:'Saymur (Chaul)', Kayal:'Kayal (Ma‘abar)', Lamreh:'Lamreh', Trowulan:'Trowulan (Majapahit)', Pontian:'Pontian boat', Oman:'Oman (Sohar)', Daibul:'Daibul', Patna:'Patna (Bihar opium)', Basra2:'Basra', Visakhapatnam:'Visakhapatnam', Motupalli:'Motupalli',  SriLanka:'Sri Lanka', ChangAn:"Chang'an (Xi'an)", OcEo:'Oc Eo (Funan)', RatuBoko:'Ratu Boko', KlongThom:'Klong Thom', Nakhon:'Nakhon Si Thammarat', WestJava:'Ciaruteun (W. Java)', NhaTrang:'Vo Canh', MySon:'My Son', Kongwang:'Mt Kongwang', Canton:'Canton (Guangzhou)', Quanzhou:'Quanzhou (Zaitun)', Palembang:'Palembang (Srivijaya)', Tamralipti:'Tamralipti (Tamluk)', Shandong:'Shandong (Faxian lands)', Java:'Java (Yepoti?)', Kutei:'Kutei (Borneo)', Barus:'Barus' };
+const LABEL = { KualaLumpur:'Kuala Lumpur', Medan:'Medan (Deli)', Mukden:'Mukden', Dairen:'Dairen (Dalian)', Amoy:'Amoy (Xiamen)', Cairo:'Fustat (Old Cairo)', Qasim:'al-Qasim (Buraydah, Unayzah)', Jubayl:'al-Jubayl', Uqayr:'al-Uqayr', BandarAbbas:'Bandar Abbas (Gombroon)', Mocha:'Mocha (al-Mukka)', HongKong:'Hong Kong', Lintin:'Lintin', Sulawesi:'Sulawesi (Pontanoa)', Moluccas:'Moluccas →', ThaKae:'Tha Kae', Belitung:'Belitung wreck (c.826)', Quseir:'Quseir al-Qadim', Chaul:'Saymur (Chaul)', Kayal:'Kayal (Ma‘abar)', Lamreh:'Lamreh', Trowulan:'Trowulan (Majapahit)', Pontian:'Pontian boat', Oman:'Oman (Sohar)', Daibul:'Daibul', Patna:'Patna (Bihar opium)', Basra2:'Basra', Visakhapatnam:'Visakhapatnam', Motupalli:'Motupalli',  SriLanka:'Sri Lanka', ChangAn:"Chang'an (Xi'an)", OcEo:'Oc Eo (Funan)', RatuBoko:'Ratu Boko', KlongThom:'Klong Thom', Nakhon:'Nakhon Si Thammarat', WestJava:'Ciaruteun (W. Java)', NhaTrang:'Vo Canh', MySon:'My Son', Kongwang:'Mt Kongwang', Canton:'Canton (Guangzhou)', Quanzhou:'Quanzhou (Zaitun)', Palembang:'Palembang (Srivijaya)', Tamralipti:'Tamralipti (Tamluk)', Shandong:'Shandong (Faxian lands)', Java:'Java (Yepoti?)', Kutei:'Kutei (Borneo)', Barus:'Barus' };
 
 // sea-lane waypoints (lon,lat) keep routes off land
 const HORMUZ_STRAIT = [[56.8,26.6],[57.6,25.2]];
@@ -172,6 +173,20 @@ const MAPS = {
     points: ['Patna','Calcutta','Bombay','Madras','Penang','Malacca','Singapore','Lintin','Macao','HongKong','Canton','Benkulen'],
     legendX: 290,
   },
+  s23_migrations: {
+    title: 'Asia\u2019s great migrations, 1850\u20131930: India \u2192 Burma, Ceylon, Malaya; south China \u2192 Southeast Asia; north China \u2192 Manchuria (Amrith)',
+    routes: [
+      { pts:['Madras',[83,14],[90,15],'Rangoon'], cls:'gold', label:'Indian labour and traders (Burma 12\u201315 m, Ceylon ~8 m, Malaya ~4 m)' },
+      { pts:['Nagapattinam',[81.5,9.6],'Colombo'], cls:'gold' },
+      { pts:['Nagapattinam',[86,8],[94,6.5],'Penang','KualaLumpur'], cls:'gold' },
+      { pts:['Amoy','Swatow','HongKong',[112,18],VIETNAM_C,VIETNAM_S,[105,3],'Singapore'], cls:'sea', label:'Chinese migrants from Fujian and Guangdong (~19 m)' },
+      { pts:[VIETNAM_S,[102,9],'Bangkok'], cls:'sea' },
+      { pts:['Singapore',MALACCA_STRAIT_S,'Medan'], cls:'sea' },
+      { pts:['Shandong',[121.5,37.8],'Dairen','Mukden'], cls:'atisa', label:'North China \u2192 Manchuria (28\u201333 m)' },
+    ],
+    points: ['Calcutta','Madras','Nagapattinam','Colombo','Rangoon','Penang','KualaLumpur','Singapore','Medan','Bangkok','Saigon','HongKong','Swatow','Amoy','Canton','Shandong','Dairen','Mukden'],
+    legendX: 290,
+  },
   s20_ports: {
     title: 'Port cities of the western Indian Ocean (Barendse) and the colonial port cities (Kosambi & Brush)',
     routes: [
@@ -253,6 +268,7 @@ function mapSVG(id) {
 
 // label offsets: [dx, dy, anchor]
 const OFFSETS = {
+  s23_migrations: { Penang:[-5,-2,'end'], KualaLumpur:[5,4], Singapore:[5,8], Medan:[-5,4,'end'], HongKong:[5,10], Swatow:[5,-2], Amoy:[5,-3], Canton:[-5,-4,'end'], Nagapattinam:[-5,4,'end'], Madras:[5,-3], Colombo:[-5,4,'end'], Rangoon:[5,4], Dairen:[-5,4,'end'], Mukden:[-5,-4,'end'], Shandong:[5,8], Bangkok:[-5,-3,'end'], Saigon:[5,6], Calcutta:[5,-3] },
   silk_roads: { Chittagong:[0,13,'middle'], Dhaka:[5,7], Arakan:[-6,12,'end'] },
   s12_qusman: { Basra:[5,10], Baghdad:[5,-5], Kuwait:[5,-3], Bahrain:[6,4], Jubayl:[-5,-4,'end'], Uqayr:[-5,8,'end'], Madinah:[-5,4,'end'] },
   s17_surat: { Surat:[-5,4,'end'], Broach:[5,6], Baroda:[5,3], Cambay:[-5,-4,'end'], Ahmadabad:[5,-2], Daman:[-5,6,'end'], Bombay:[-5,6,'end'], Basra:[5,10] },

@@ -235,3 +235,14 @@ ol.mcq li{break-inside:avoid;margin-bottom:7px}
 .answer p, .answer .q { break-inside: avoid; }
 .answer > .box-title { break-after: avoid; }
 .avoid .answer { break-inside: avoid; }
+
+/* ---------- open-book page finder ---------- */
+table.findit th { background: #263049; color: #fff; }
+table.findit td:last-child { white-space: nowrap; font-family: Inter, sans-serif; font-weight: 600; font-size: 8.3pt; color: #263049; width: 24%; }
+table.findit td:first-child { width: 76%; }
+.pg { font-family: Inter, sans-serif; font-size: 7.8pt; font-weight: 700; color: #6a3d9e; white-space: nowrap; }
+.steps { counter-reset: st; margin: 2mm 0 3mm; padding: 0; list-style: none; }
+.steps > li { counter-increment: st; position: relative; padding: 1.2mm 0 1.2mm 9mm; border-bottom: 1px dashed #d5dae3; break-inside: avoid; }
+.steps > li::before { content: counter(st); position: absolute; left: 0; top: 1.3mm; width: 6mm; height: 6mm; border-radius: 50%; background: #263049; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 8pt; text-align: center; line-height: 6mm; }
+.box.connect { border-left: 4px solid var(--teal); background: var(--teal-bg); }
+.box.connect > .box-title { color: var(--teal); }
